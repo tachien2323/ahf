@@ -326,7 +326,7 @@ export function ClaimsNotesContact({
               </h3>
               <div className="space-y-3 text-sm">
                 <div className="p-3.5 rounded-xl bg-white/5 border border-white/10 space-y-1">
-                  <div className="font-bold text-white">Mrs. Phạm Thị Mai (Bolttech VN)</div>
+                  <div className="font-bold text-white">Mrs. Phạm Thị Quỳnh Mai (Bolttech VN)</div>
                   <div className="flex items-center gap-2 text-xs text-[#E4E1F5]">
                     <Phone className="w-3.5 h-3.5 text-[#34C8D2]" />
                     <a href="tel:0904990910" className="hover:text-[#34C8D2]">
