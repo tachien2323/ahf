@@ -176,7 +176,7 @@ ${compiledKnowledge}
           headers: {
             Authorization: `Bearer ${apiKey}`,
             "Content-Type": "application/json",
-            "HTTP-Referer": "https://ahf.vercel.app",
+            "HTTP-Referer": "https://ahf2027.vercel.app",
             "X-Title": "AHF Insurance Portal - Bolttech Vietnam",
           },
           body: JSON.stringify({
