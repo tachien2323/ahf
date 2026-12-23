@@ -137,7 +137,7 @@ export function HeroAndGeneral({ onOpenChat }: HeroAndGeneralProps) {
                     <div className="text-xs font-bold uppercase tracking-wider text-[#4A4766] whitespace-nowrap">
                       {item.label}
                     </div>
-                    <div className="text-sm sm:text-base font-extrabold text-[#180F50] mt-0.5 break-words">
+                    <div className="text-[13px] sm:text-sm font-extrabold text-[#180F50] mt-0.5 break-words">
                       {item.value}
                     </div>
                     <div className="text-xs sm:text-sm text-[#4A4766] mt-0.5">

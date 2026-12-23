@@ -49,12 +49,12 @@ export function Header() {
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden xl:flex items-center gap-1 shrink-0">
+        <nav className="hidden xl:flex items-center gap-0.5 shrink-0">
           {navItems.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="px-3 py-2 rounded-lg text-sm font-medium text-[#E4E1F5] hover:text-white hover:bg-white/10 transition-colors whitespace-nowrap"
+              className="px-2.5 py-2 rounded-lg text-[13px] font-medium text-[#E4E1F5] hover:text-white hover:bg-white/10 transition-colors whitespace-nowrap"
             >
               {item.label}
             </a>

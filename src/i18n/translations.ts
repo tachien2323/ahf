@@ -4,18 +4,18 @@ export const translations = {
   vi: {
     brand: {
       company: "Bolttech Việt Nam",
-      clientSub: "AIDS Healthcare Foundation · 2026 – 2027",
+      clientSub: "AHF · Kỳ 2026 – 2027",
       skipToContent: "Nhảy tới nội dung chính",
     },
     nav: {
       general: "Thông tin chung",
-      benefits: "Quyền lợi Nhân viên",
-      documents: "Kho tài liệu (7)",
-      claims: "Bồi thường & Insmart",
-      notes: "Lưu ý & Loại trừ",
+      benefits: "Quyền lợi",
+      documents: "Tài liệu (7)",
+      claims: "Bồi thường",
+      notes: "Lưu ý",
       contact: "Liên hệ",
       admin: "Quản trị",
-      lookupDocsBtn: "Tra cứu & Tải tài liệu",
+      lookupDocsBtn: "Tải tài liệu",
     },
     hero: {
       badge: "BẢO HIỂM SỨC KHỎE & TAI NẠN · 13/12/2026 – 12/12/2027",
@@ -581,18 +581,18 @@ export const translations = {
   en: {
     brand: {
       company: "Bolttech Vietnam",
-      clientSub: "AIDS Healthcare Foundation · 2026 – 2027",
+      clientSub: "AHF · 2026 – 2027",
       skipToContent: "Skip to main content",
     },
     nav: {
       general: "Overview",
-      benefits: "Employee Benefits",
-      documents: "Document Hub (7)",
-      claims: "Claims & Insmart",
-      notes: "Notes & Exclusions",
+      benefits: "Benefits",
+      documents: "Documents (7)",
+      claims: "Claims",
+      notes: "Notes",
       contact: "Contact",
       admin: "Admin",
-      lookupDocsBtn: "Search & Download Docs",
+      lookupDocsBtn: "Download Docs",
     },
     hero: {
       badge: "HEALTH & PERSONAL ACCIDENT INSURANCE · 13/12/2026 – 12/12/2027",
