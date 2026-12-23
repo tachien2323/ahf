@@ -202,10 +202,10 @@ export function HeroAndGeneral({ onOpenChat }: HeroAndGeneralProps) {
             <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="bg-[#180F50] text-white text-xs sm:text-sm">
-                  <th className="py-3.5 px-4 sm:px-6 font-bold w-1/3">
+                  <th className="py-3.5 px-4 sm:px-6 font-bold w-[42%]">
                     {t.general.waitingCols.criteria}
                   </th>
-                  <th className="py-3.5 px-4 sm:px-6 font-bold">
+                  <th className="py-3.5 px-4 sm:px-6 font-bold w-[58%]">
                     {t.general.waitingCols.detail}
                   </th>
                 </tr>

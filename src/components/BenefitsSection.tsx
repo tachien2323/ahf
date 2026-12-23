@@ -34,7 +34,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
 
   const overviewRows: BenefitRowData[] = [
     {
-      labelVi: "I. Bảo hiểm Sinh mạng (Tử vong / TTVV do ốm đau, bệnh tật, thai sản)",
+      labelVi: "I. Bảo\u00A0hiểm Sinh\u00A0mạng (Tử\u00A0vong / TTVV do ốm\u00A0đau, bệnh\u00A0tật, thai\u00A0sản)",
       labelEn: "I. Life Insurance (Death / Permanent Disability due to Illness, Disease, Maternity)",
       subVi: "Phạm vi lãnh thổ: Việt Nam",
       subEn: "Territorial scope: Vietnam",
@@ -43,7 +43,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       highlight: true,
     },
     {
-      labelVi: "II.1. Tử vong / Thương tật vĩnh viễn do Tai nạn",
+      labelVi: "II.1. Tử\u00A0vong / Thương\u00A0tật vĩnh\u00A0viễn do Tai\u00A0nạn",
       labelEn: "II.1. Accidental Death / Permanent Disability",
       subVi: "Hậu quả trong vòng 104 tuần kể từ ngày xảy ra tai nạn · Phạm vi: Việt Nam",
       subEn: "Consequences within 104 weeks of accident · Scope: Vietnam",
@@ -52,19 +52,19 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       highlight: true,
     },
     {
-      labelVi: "Thương tật toàn bộ vĩnh viễn (từ 81% trở lên)",
+      labelVi: "Thương\u00A0tật toàn\u00A0bộ vĩnh\u00A0viễn (từ 81% trở lên)",
       labelEn: "Total Permanent Disability (81% and above)",
       valueVi: "Tối đa 500.000.000 ₫/năm (100% STBH)",
       valueEn: "Up to 500,000,000 VND/year (100% Sum Insured)",
     },
     {
-      labelVi: "Thương tật bộ phận vĩnh viễn",
+      labelVi: "Thương\u00A0tật bộ\u00A0phận vĩnh\u00A0viễn",
       labelEn: "Partial Permanent Disability",
       valueVi: "Trả theo tỷ lệ % của 500.000.000 ₫ theo Bảng tỷ lệ thương tật",
       valueEn: "Paid per % of 500,000,000 VND under Disability Schedule",
     },
     {
-      labelVi: "II.2. Chi phí y tế do Tai nạn (Nội trú & Ngoại trú)",
+      labelVi: "II.2. Chi\u00A0phí y\u00A0tế do Tai\u00A0nạn (Nội\u00A0trú & Ngoại\u00A0trú)",
       labelEn: "II.2. Accidental Medical Expenses (Inpatient & Outpatient)",
       valueVi: plan?.accidentMedicalLimit || "105.000.000 ₫/năm",
       valueEn: "105,000,000 VND/year",
@@ -98,7 +98,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
 
   const inpatientRows: BenefitRowData[] = [
     {
-      labelVi: "III. Tổng hạn mức Điều trị Nội trú (Ốm đau, bệnh tật, thai sản)",
+      labelVi: "III. Tổng hạn\u00A0mức Điều\u00A0trị Nội\u00A0trú (Ốm\u00A0đau, bệnh\u00A0tật, thai\u00A0sản)",
       labelEn: "III. Total Inpatient Limit (Illness, Disease, Maternity)",
       subVi: "Phạm vi lãnh thổ: Việt Nam",
       subEn: "Territorial scope: Vietnam",
@@ -107,7 +107,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       highlight: true,
     },
     {
-      labelVi: "1. Viện phí & Tiền giường (Tối đa 60 ngày/năm)",
+      labelVi: "1. Viện\u00A0phí & Tiền\u00A0giường (Tối\u00A0đa 60 ngày/năm)",
       labelEn: "1. Hospitalization & Room/Board (Max 60 days/year)",
       subVi: "Phòng đơn tiêu chuẩn (loại trừ VIP/hạng sang); gồm XN, CĐHA, thuốc, đỡ đẻ, điều trị trong ngày, VLTL nội trú...",
       subEn: "Standard single room (excl. VIP/luxury); includes labs, imaging, drugs, delivery, day-care, inpatient PT...",
@@ -115,7 +115,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       valueEn: "10,500,000 VND/day",
     },
     {
-      labelVi: "2. Chi phí Phẫu thuật (Nội trú, trong ngày & ngoại trú)",
+      labelVi: "2. Chi\u00A0phí Phẫu\u00A0thuật (Nội\u00A0trú, trong\u00A0ngày & ngoại\u00A0trú)",
       labelEn: "2. Surgery Expenses (Inpatient, Day-surgery & Outpatient)",
       subVi: "Gồm phòng mổ, gây mê, CĐ trước mổ, hồi sức, bộ phận giả thiết yếu duy trì sự sống, phẫu thuật lại...",
       subEn: "Includes OR, anesthesia, pre-op diagnostics, recovery, life-sustaining prostheses, re-surgery...",
@@ -123,7 +123,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       valueEn: "Covered in full — Up to 210,000,000 VND/year",
     },
     {
-      labelVi: "3. Phòng chăm sóc đặc biệt (ICU — Tối đa 60 ngày/năm)",
+      labelVi: "3. Phòng chăm\u00A0sóc đặc\u00A0biệt (ICU — Tối\u00A0đa 60 ngày/năm)",
       labelEn: "3. Intensive Care Unit (ICU — Max 60 days/year)",
       valueVi: "Tối đa STBH (210.000.000 ₫/năm)",
       valueEn: "Up to Sum Insured (210,000,000 VND/year)",
@@ -185,7 +185,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       valueEn: "3,500,000 VND/year",
     },
     {
-      labelVi: "14. Quyền lợi Thai sản (Sinh thường, Sinh mổ & Biến chứng thai sản)",
+      labelVi: "14. Quyền\u00A0lợi Thai\u00A0sản (Sinh\u00A0thường, Sinh\u00A0mổ & Biến\u00A0chứng thai\u00A0sản)",
       labelEn: "14. Maternity Benefit (Normal Delivery, C-Section & Complications)",
       subVi: "Chi trả theo các giới hạn phụ từ mục 1 đến mục 11, tối đa 50.000.000 ₫/năm",
       subEn: "Paid per sub-limits 1–11 above, up to 50,000,000 VND/year",
@@ -197,7 +197,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
 
   const outpatientRows: BenefitRowData[] = [
     {
-      labelVi: "IV. Tổng hạn mức Điều trị Ngoại trú",
+      labelVi: "IV. Tổng hạn\u00A0mức Điều\u00A0trị Ngoại\u00A0trú",
       labelEn: "IV. Total Outpatient Treatment Limit",
       valueVi: plan?.outpatientTotalLimit || "20.000.000 ₫/năm",
       valueEn: "20,000,000 VND/year",
@@ -218,7 +218,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       valueEn: "200,000 VND/day",
     },
     {
-      labelVi: "V. Điều trị Nha khoa (Chăm sóc răng cơ bản)",
+      labelVi: "V. Điều\u00A0trị Nha\u00A0khoa (Chăm\u00A0sóc răng cơ\u00A0bản)",
       labelEn: "V. Dental Treatment (Basic Dental Care)",
       subVi: "Khám, X-quang, điều trị tủy, hàn/trám răng (amalgam, composite, fuji), viêm lợi, nhổ răng bệnh lý, lấy cao răng (2 lần/năm), viêm nha chu",
       subEn: "Exam, X-ray, root canal, fillings (amalgam, composite, fuji), gingivitis, pathological extraction, scaling (2x/yr), periodontitis",
@@ -227,7 +227,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       highlight: true,
     },
     {
-      labelVi: "VI. Khám sức khỏe định kỳ (Hoàn phí 90% phần còn lại nếu không dùng hết)",
+      labelVi: "VI. Khám sức\u00A0khỏe định\u00A0kỳ (Hoàn\u00A0phí 90% phần còn\u00A0lại nếu không dùng hết)",
       labelEn: "VI. Annual Health Checkup (90% refund of unused balance)",
       subVi: "Nếu kiểm tra sức khỏe phát hiện bệnh và kê đơn thuốc sẽ thanh toán tiền thuốc liên quan (ĐKMR 18)",
       subEn: "Prescribed medication for illnesses diagnosed during checkup is covered (Ext. 18)",
@@ -250,10 +250,10 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
         <table className="w-full text-left border-collapse">
           <thead>
             <tr className="bg-[#180F50] text-white text-xs sm:text-sm">
-              <th className="py-4 px-4 sm:px-6 font-bold w-1/2">
+              <th className="py-4 px-4 sm:px-6 font-bold w-[54%]">
                 {t.benefits.colBenefit}
               </th>
-              <th className="py-4 px-4 sm:px-6 font-bold w-1/2">
+              <th className="py-4 px-4 sm:px-6 font-bold w-[46%]">
                 {t.benefits.colLimit}
               </th>
             </tr>
