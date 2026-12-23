@@ -213,7 +213,7 @@ export const translations = {
         },
         {
           num: "12",
-          title: "Nhân viên nhận tiền bồi thường thay cho Người thân",
+          title: "Nhân\u00A0viên nhận tiền bồi\u00A0thường thay cho Người\u00A0thân",
           limit: "Chuyển trực tiếp cho Nhân viên",
           desc: "Đối với chi phí y tế thực tế (nếu có phát sinh trong phạm vi HĐ), CTBH chuyển khoản trực tiếp cho Nhân viên theo thông tin trên Claim Form.",
         },

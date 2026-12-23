@@ -109,7 +109,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
     {
       labelVi: "1. Viện\u00A0phí & Tiền\u00A0giường (Tối\u00A0đa 60 ngày/năm)",
       labelEn: "1. Hospitalization & Room/Board (Max 60 days/year)",
-      subVi: "Phòng đơn tiêu chuẩn (loại trừ VIP/hạng sang); gồm XN, CĐHA, thuốc, đỡ đẻ, điều trị trong ngày, VLTL nội trú...",
+      subVi: "Phòng đơn tiêu\u00A0chuẩn (loại\u00A0trừ VIP/hạng\u00A0sang); gồm XN, CĐHA, thuốc, đỡ\u00A0đẻ, điều\u00A0trị trong\u00A0ngày, VLTL nội\u00A0trú...",
       subEn: "Standard single room (excl. VIP/luxury); includes labs, imaging, drugs, delivery, day-care, inpatient PT...",
       valueVi: plan?.roomBoardEmployeeLimit || "10.500.000 ₫/ngày",
       valueEn: "10,500,000 VND/day",
@@ -175,7 +175,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
     {
       labelVi: "12. Trợ cấp trong thời gian nằm viện",
       labelEn: "12. Hospital Cash Allowance",
-      valueVi: "210.000 ₫/ngày (Viện tư / Khoa DV viện công) · 420.000 ₫/ngày (Viện công)",
+      valueVi: "210.000 ₫/ngày (Viện\u00A0tư / Khoa DV viện\u00A0công) · 420.000 ₫/ngày (Viện\u00A0công)",
       valueEn: "210,000 VND/day (Private / Service dept) · 420,000 VND/day (Public)",
     },
     {
@@ -204,7 +204,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
       highlight: true,
     },
     {
-      labelVi: "1. Khám bệnh, Thuốc kê đơn, XN/X-quang, Thủ thuật ngoại trú, Biến chứng thai sản ngoại trú",
+      labelVi: "1. Khám\u00A0bệnh, Thuốc kê\u00A0đơn, XN/X-quang, Thủ\u00A0thuật ngoại\u00A0trú, Biến\u00A0chứng thai\u00A0sản ngoại\u00A0trú",
       labelEn: "1. Consultation, Prescribed Drugs, Labs/X-ray, Outpatient Procedures, Outpatient Maternity Complications",
       subVi: "Gồm cả vật tư tiêu hao tại CSYT & lần khám VLTL đầu tiên mỗi đợt điều trị",
       subEn: "Includes medical consumables at clinic & initial PT consultation per course",
@@ -220,7 +220,7 @@ export function BenefitsSection({ plans }: BenefitsSectionProps) {
     {
       labelVi: "V. Điều\u00A0trị Nha\u00A0khoa (Chăm\u00A0sóc răng cơ\u00A0bản)",
       labelEn: "V. Dental Treatment (Basic Dental Care)",
-      subVi: "Khám, X-quang, điều trị tủy, hàn/trám răng (amalgam, composite, fuji), viêm lợi, nhổ răng bệnh lý, lấy cao răng (2 lần/năm), viêm nha chu",
+      subVi: "Khám, X-quang, điều\u00A0trị tủy, hàn/trám\u00A0răng (amalgam, composite, fuji), viêm\u00A0lợi, nhổ răng bệnh\u00A0lý, lấy cao\u00A0răng (2 lần/năm), viêm nha\u00A0chu",
       subEn: "Exam, X-ray, root canal, fillings (amalgam, composite, fuji), gingivitis, pathological extraction, scaling (2x/yr), periodontitis",
       valueVi: plan?.dentalLimit || "6.000.000 ₫/năm",
       valueEn: "6,000,000 VND/year",
