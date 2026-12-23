@@ -11,7 +11,6 @@ import {
   CalendarRange,
   Globe2,
   Sparkles,
-  Clock,
   ShieldCheck,
 } from "lucide-react";
 
@@ -181,51 +180,6 @@ export function HeroAndGeneral({ onOpenChat }: HeroAndGeneralProps) {
                 </p>
               </div>
             ))}
-          </div>
-        </div>
-
-        {/* Waiting Periods Table */}
-        <div className="bg-white rounded-2xl shadow-sm border border-[#E6E8F0] overflow-hidden">
-          <div className="p-6 sm:p-8 border-b border-[#E6E8F0] flex items-start gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#EAF9FA] text-[#1FA3AD] flex items-center justify-center shrink-0">
-              <Clock className="w-5 h-5" />
-            </div>
-            <div>
-              <h3 className="text-lg sm:text-xl font-extrabold text-[#180F50]">
-                {t.general.waitingTitle}
-              </h3>
-              <p className="text-sm text-[#4A4766] mt-1">{t.general.waitingSubtitle}</p>
-            </div>
-          </div>
-
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="bg-[#180F50] text-white text-xs sm:text-sm">
-                  <th className="py-3.5 px-4 sm:px-6 font-bold w-[42%]">
-                    {t.general.waitingCols.criteria}
-                  </th>
-                  <th className="py-3.5 px-4 sm:px-6 font-bold w-[58%]">
-                    {t.general.waitingCols.detail}
-                  </th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#E6E8F0] text-xs sm:text-sm">
-                {t.general.waitingRows.map((row) => (
-                  <tr
-                    key={row.criteria}
-                    className={row.highlightDiff ? "bg-[#F4FBFB]" : "bg-white"}
-                  >
-                    <td className="py-3.5 px-4 sm:px-6 font-bold text-[#180F50] align-top">
-                      {row.criteria}
-                    </td>
-                    <td className="py-3.5 px-4 sm:px-6 text-[#4A4766] align-top leading-relaxed">
-                      {row.detail}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
           </div>
         </div>
       </section>

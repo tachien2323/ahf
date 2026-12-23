@@ -26,7 +26,7 @@ export const translations = {
       btnChat: "Hỏi Trợ lý AI 24/7",
     },
     general: {
-      sectionTag: "I · THÔNG TIN CHUNG & THỜI GIAN CHỜ",
+      sectionTag: "I · THÔNG TIN CHUNG HỢP ĐỒNG",
       title: "Hợp\u00A0đồng Bảo\u00A0hiểm Sức\u00A0khỏe & Tai\u00A0nạn AHF",
       policyBadge: "PTI GIA ĐỊNH · INSMART · BOLTTECH",
       items: [
@@ -603,7 +603,7 @@ export const translations = {
       btnChat: "Ask 24/7 AI Advisor",
     },
     general: {
-      sectionTag: "I · POLICY OVERVIEW & WAITING PERIODS",
+      sectionTag: "I · POLICY OVERVIEW",
       title: "AHF Group Health & Personal Accident Policy",
       policyBadge: "PTI GIA DINH · INSMART · BOLTTECH",
       items: [
