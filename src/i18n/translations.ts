@@ -1,0 +1,1008 @@
+export type Language = "vi" | "en";
+
+export const translations = {
+  vi: {
+    brand: {
+      company: "Bolttech Việt Nam",
+      clientSub: "AIDS Healthcare Foundation · 2026 – 2027",
+      skipToContent: "Nhảy tới nội dung chính",
+    },
+    nav: {
+      general: "Thông tin chung",
+      benefits: "Quyền lợi Nhân viên",
+      documents: "Kho tài liệu (7)",
+      claims: "Bồi thường & Insmart",
+      notes: "Lưu ý & Loại trừ",
+      contact: "Liên hệ",
+      admin: "Quản trị",
+      lookupDocsBtn: "Tra cứu & Tải tài liệu",
+    },
+    hero: {
+      badge: "BẢO HIỂM SỨC KHỎE & TAI NẠN · 13/12/2026 – 12/12/2027",
+      title: "Cổng thông tin Bảo hiểm Sức khỏe & Tai nạn AIDS Healthcare Foundation",
+      btnBenefits: "Xem bảng quyền lợi",
+      btnDocuments: "Kho 7 tài liệu & Biểu mẫu",
+      btnClaims: "Hướng dẫn bồi thường",
+      btnChat: "Hỏi Trợ lý AI 24/7",
+    },
+    general: {
+      sectionTag: "I · THÔNG TIN CHUNG & THỜI GIAN CHỜ",
+      title: "Hợp\u00A0đồng Bảo\u00A0hiểm Sức\u00A0khỏe & Tai\u00A0nạn AHF",
+      policyBadge: "PTI GIA ĐỊNH · INSMART · BOLTTECH",
+      items: [
+        {
+          label: "KHÁCH HÀNG",
+          value: "AIDS Healthcare Foundation",
+          sub: "Chương trình dành riêng cho Nhân viên AHF",
+        },
+        {
+          label: "SỐ HỢP ĐỒNG",
+          value: "0000091/HD/CN.4.5/047-KD03/2026",
+          sub: "BH PTI Gia Định · TPA Insmart · Tư vấn Bolttech",
+        },
+        {
+          label: "THỜI HẠN BẢO HIỂM",
+          value: "13/12/2026 – 12/12/2027",
+          sub: "12 tháng (bao gồm cả 02 ngày này)",
+        },
+        {
+          label: "PHẠM VI ĐỊA LÝ",
+          value: "Việt Nam",
+          sub: "Áp dụng cho toàn bộ quyền lợi trong HĐ",
+        },
+      ],
+      highlightsTitle: "Điểm Nổi Bật của Chương trình Nhân viên AHF (2026 – 2027)",
+      highlightsSubtitle:
+        "Các quyền lợi và điều khoản mở rộng thiết thực dành cho Cán bộ nhân viên AIDS Healthcare Foundation:",
+      highlights: [
+        {
+          tag: "Bảo hiểm Sinh mạng & Tai nạn",
+          title: "Sinh mạng 100 triệu · Tai nạn lên tới 500 triệu/năm",
+          desc: "Chi phí y tế do tai nạn tới 105.000.000₫/năm (gồm taxi cấp cứu 300.000₫/ca) và Quỹ hỗ trợ giáo dục 5.000.000₫ cho con nếu nhân viên tử vong do tai nạn.",
+        },
+        {
+          tag: "Nội trú & Thai sản",
+          title: "Nội trú 210 triệu/năm · Thai sản 50 triệu/năm",
+          desc: "Tiền giường phòng đơn tiêu chuẩn tới 10.500.000₫/ngày (tối đa 60 ngày), phẫu thuật chi trả toàn bộ tới 210 triệu, trợ cấp nằm viện 210.000₫–420.000₫/ngày.",
+        },
+        {
+          tag: "Ngoại trú, Nha khoa & KSK",
+          title: "Ngoại trú 20 triệu · Nha khoa 6 triệu · KSK 2,7–3,2 triệu",
+          desc: "Ngoại trú tối đa 6.000.000₫/lần khám (không giới hạn số lần). Khám sức khỏe định kỳ hoàn phí 90% phần còn lại nếu không sử dụng hết.",
+        },
+        {
+          tag: "30 Điều khoản mở rộng",
+          title: "Linh hoạt chứng từ & Mở rộng chi trả tối đa",
+          desc: "Miễn dấu chủ HĐ trên Claim Form, miễn dấu toa thuốc BV công có mã vạch, mở rộng vitamin/thuốc bổ (200k), nước muối sinh lý (200k), dược mỹ phẩm da liễu (500k).",
+        },
+      ],
+      waitingTitle: "Điều\u00A0kiện Tham\u00A0gia & Quy\u00A0định Thời\u00A0gian\u00A0chờ",
+      waitingSubtitle:
+        "Lưu\u00A0ý: Người đã tham\u00A0gia liên\u00A0tục đủ 01\u00A0năm từ hợp\u00A0đồng năm trước được MIỄN thời\u00A0gian\u00A0chờ. Tham\u00A0gia giữa kỳ tính nối\u00A0tiếp từ HĐ 2025–2026.",
+      waitingCols: {
+        criteria: "Hạng mục quy định",
+        detail: "Áp dụng cho Nhân viên AHF (HĐ 2026 – 2027)",
+      },
+      waitingRows: [
+        {
+          criteria: "Đối tượng & Độ tuổi tham gia",
+          detail:
+            "Nhân viên có HĐLĐ / HĐ thử việc hợp pháp với AHF, từ đủ 15 ngày tuổi đến hết 65 tuổi; không mắc bệnh tâm thần, phong, động kinh; không bị thương tật vĩnh viễn từ 80% trở lên.",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Tai nạn",
+          detail: "Miễn thời gian chờ (0 ngày)",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Ốm bệnh thông thường / Nha khoa / Khám thai định kỳ",
+          detail: "30 ngày (đối với người tham gia mới lần đầu từ đầu HĐ 2026)",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Điều trị Bệnh đặc biệt & Bệnh có sẵn",
+          detail: "365 ngày (Miễn chờ nếu đã tham gia đủ 01 năm từ HĐ năm trước)",
+          highlightDiff: true,
+        },
+        {
+          criteria: "Biến chứng thai sản",
+          detail: "60 ngày (Miễn chờ nếu đã tham gia đủ 01 năm từ HĐ năm trước)",
+          highlightDiff: true,
+        },
+        {
+          criteria: "Sinh đẻ (Thai sản)",
+          detail: "270 ngày (Miễn chờ nếu đã tham gia đủ 01 năm từ HĐ năm trước)",
+          highlightDiff: true,
+        },
+        {
+          criteria: "Tử vong / TTVV do ốm bệnh thông thường",
+          detail: "30 ngày",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Tử vong / TTVV do bệnh đặc biệt, bệnh có sẵn, thai sản",
+          detail: "270 ngày",
+          highlightDiff: true,
+        },
+      ],
+    },
+    benefits: {
+      sectionTag: "II · BẢNG QUYỀN LỢI BẢO HIỂM CHI TIẾT",
+      title: "Quyền\u00A0lợi Bảo\u00A0hiểm Nhân\u00A0viên AHF & 30\u00A0Mở\u00A0rộng",
+      subtitle:
+        "Tra\u00A0cứu đầy\u00A0đủ hạn\u00A0mức chi\u00A0trả Sinh\u00A0mạng, Tai\u00A0nạn, Nội\u00A0trú, Thai\u00A0sản, Ngoại\u00A0trú, Nha\u00A0khoa, Khám\u00A0sức\u00A0khỏe định\u00A0kỳ và 30 Điều\u00A0khoản mở\u00A0rộng.",
+      colBenefit: "Hạng mục quyền lợi bảo hiểm",
+      colLimit: "Mức giới hạn & Điều kiện áp dụng",
+      tabs: {
+        overview: "Sinh mạng & Tai nạn",
+        inpatient: "Nội trú & Thai sản",
+        outpatient: "Ngoại trú, Nha khoa & KSK",
+        extensions: "30 Điều khoản Mở rộng",
+      },
+      downloadHandbook: "Tải Sổ tay Bảo hiểm AHF (.pdf)",
+      extensionsTitle: "30 Điều khoản Mở rộng Đặc biệt trong Hợp đồng AHF",
+      extensionsSubtitle:
+        "Tổng hợp đầy đủ 30 điều khoản mở rộng đã được đàm phán riêng cho Cán bộ nhân viên AIDS Healthcare Foundation:",
+      extensionsList: [
+        {
+          num: "01",
+          title: "Điều khoản bảo hiểm liên tục",
+          limit: "Bảo lưu thời gian chờ liên tục",
+          desc: "Tiếp tục bảo hiểm các quyền lợi sức khỏe và tai nạn nối tiếp từ hợp đồng PTI năm trước; nâng quyền lợi thì thời gian chờ chỉ áp dụng cho phần chênh lệch.",
+        },
+        {
+          num: "02",
+          title: "Ngộ độc thức ăn, đồ uống và khí độc",
+          limit: "Chi trả theo Quyền lợi Tai nạn (tích tụ tối đa 2,1 tỷ/vụ)",
+          desc: "Coi sự kiện ngộ độc như sự kiện tai nạn và chi trả dưới quyền lợi Bảo hiểm tai nạn.",
+        },
+        {
+          num: "03",
+          title: "Đình công, gây rối và bạo loạn dân sự",
+          limit: "Áp dụng",
+          desc: "Mở rộng phạm vi bảo hiểm cho rủi ro phát sinh từ đình công, gây rối, bạo loạn dân sự.",
+        },
+        {
+          num: "04",
+          title: "Tấn công và giết người vô cớ",
+          limit: "Áp dụng",
+          desc: "Bảo hiểm cho tử vong, TTVV hoặc chi phí y tế do âm mưu sát hại hoặc tấn công vô cớ (không do NĐBH hậu thuẫn/hợp tác).",
+        },
+        {
+          num: "05",
+          title: "Chi phí điều trị Đông y, nắn xương/khớp",
+          limit: "Áp dụng theo hạn mức hợp đồng",
+          desc: "Mở rộng chi trả chi phí điều trị Đông y, nắn xương khớp hợp pháp.",
+        },
+        {
+          num: "06",
+          title: "Khoáng chất, vitamin/vitamin tổng hợp và thuốc bổ",
+          limit: "Tối đa 200.000₫/năm",
+          desc: "Bao gồm thuốc dự phòng/tăng cường miễn dịch có số đăng ký lưu hành là thuốc (Bộ Y tế), số ngày dùng không quá số ngày thuốc chính.",
+        },
+        {
+          num: "07",
+          title: "Sterima, Xisat, Humer, NaCl và các chất tương đương",
+          limit: "Tối đa 200.000₫/năm",
+          desc: "Thanh toán theo đơn kê của bác sĩ cho các dung dịch vệ sinh mũi/xoang.",
+        },
+        {
+          num: "08",
+          title: "Điều trị các bất thường về sinh hóa, chuyển hóa",
+          limit: "Chi trả theo quyền lợi hợp đồng",
+          desc: "Bảo hiểm điều trị tăng lipid máu (mỡ máu), men gan cao, nồng độ canxi thấp hoặc tình trạng tương tự.",
+        },
+        {
+          num: "09",
+          title: "Dao mổ trĩ theo phương pháp Longo",
+          limit: "Đồng bảo hiểm 70/30",
+          desc: "Với điều kiện sự kiện bảo hiểm thuộc phạm vi bảo hiểm, PTI chi trả 70%, NĐBH tự chi trả 30%.",
+        },
+        {
+          num: "10",
+          title: "Thời gian sử dụng thuốc của bệnh dài ngày",
+          limit: "Tối đa 90 ngày theo kê đơn",
+          desc: "Áp dụng cho bệnh thuộc danh mục bệnh cần chữa trị dài ngày của Bộ Y tế (bệnh thông thường tối đa 30 ngày).",
+        },
+        {
+          num: "11",
+          title: "Miễn cung cấp hóa đơn mua thuốc nếu không yêu cầu bồi thường thuốc",
+          limit: "Miễn chứng từ hóa đơn thuốc",
+          desc: "Nếu NĐBH điều trị ngoại trú nhưng không mua thuốc hoặc không yêu cầu bồi thường tiền thuốc thì không cần nộp hóa đơn tiền thuốc.",
+        },
+        {
+          num: "12",
+          title: "Nhân viên nhận tiền bồi thường thay cho Người thân",
+          limit: "Chuyển trực tiếp cho Nhân viên",
+          desc: "Đối với chi phí y tế thực tế (nếu có phát sinh trong phạm vi HĐ), CTBH chuyển khoản trực tiếp cho Nhân viên theo thông tin trên Claim Form.",
+        },
+        {
+          num: "13",
+          title: "Miễn dấu trên toa thuốc tại Bệnh viện công",
+          limit: "Không cần dấu mộc trên đơn thuốc",
+          desc: "Áp dụng khi đơn thuốc in từ máy tính có mã vạch, mã bệnh nhân, mã khám bệnh trùng khớp các chứng từ y tế khác có đầy đủ dấu mộc BV.",
+        },
+        {
+          num: "14",
+          title: "Miễn dấu của Chủ Hợp đồng trên Claim Form",
+          limit: "Không cần dấu AHF (trừ Tử vong/TTVV)",
+          desc: "Nhân viên tự ký tên trên Giấy yêu cầu bồi thường, không cần xin chữ ký và đóng dấu của Chủ hợp đồng.",
+        },
+        {
+          num: "15",
+          title: "Miễn bảng kê chi tiết tại Bệnh viện công",
+          limit: "Nội trú < 2.000.000₫ · Ngoại trú < 500.000₫",
+          desc: "Không yêu cầu bảng kê chi tiết viện phí tại Bệnh viện công dưới các ngưỡng trên.",
+        },
+        {
+          num: "16",
+          title: "Viêm gan A, B, C; lao phổi & sốt rét; phụ khoa, nam khoa",
+          limit: "Chi trả theo giới hạn quyền lợi HĐ",
+          desc: "Mở rộng bảo hiểm nếu sự kiện bảo hiểm thuộc phạm vi hợp đồng.",
+        },
+        {
+          num: "17",
+          title: "Hoàn phí Khám sức khỏe định kỳ",
+          limit: "Hoàn 90% phần còn lại",
+          desc: "Hoàn phí 90% phần hạn mức Khám sức khỏe định kỳ còn lại nếu không sử dụng hoặc không sử dụng hết trong năm.",
+        },
+        {
+          num: "18",
+          title: "Thuốc điều trị phát hiện khi Khám sức khỏe định kỳ",
+          limit: "Chi trả tiền thuốc liên quan bệnh chẩn đoán",
+          desc: "Nếu kiểm tra sức khỏe định kỳ có chẩn đoán bệnh và kê đơn thuốc, sẽ thanh toán tiền thuốc liên quan đến bệnh được chẩn đoán.",
+        },
+        {
+          num: "19",
+          title: "Chi phí dược mỹ phẩm & Điều trị trứng cá, mụn",
+          limit: "Dược mỹ phẩm tối đa 500.000₫/năm",
+          desc: "Chi trả dược mỹ phẩm hỗ trợ da liễu (vd Cetaphil điều trị chàm khô). Với mụn/trứng cá: thanh toán kháng sinh, kháng viêm và sữa rửa mặt đặc trị mụn bác sĩ kê (không trả mỹ phẩm).",
+        },
+        {
+          num: "20",
+          title: "Linh động dấu và chứng từ y tế tại Bệnh viện công",
+          limit: "Linh hoạt thanh toán",
+          desc: "Chấp nhận nếu Sổ khám + Đơn thuốc có dấu BV (các chứng từ khác thiếu dấu), hoặc Sổ khám + chứng từ khác có dấu + đơn thuốc in hệ thống có mã vạch, mã BN.",
+        },
+        {
+          num: "21",
+          title: "Miễn chỉ định xét nghiệm, chẩn đoán hình ảnh",
+          limit: "Không cần giấy chỉ định riêng",
+          desc: "Áp dụng khi các xét nghiệm, chụp chiếu là cần thiết, phù hợp tình trạng lâm sàng, chẩn đoán và phác đồ Bộ Y tế.",
+        },
+        {
+          num: "22",
+          title: "Chi phí phẫu thuật theo yêu cầu / ngoài giờ tại BV công",
+          limit: "Tối đa 5.000.000₫/ca phẫu thuật",
+          desc: "Thanh toán chi phí phẫu thuật theo yêu cầu, ngoài giờ tại CSYT nhà nước (không bao gồm khoa quốc tế).",
+        },
+        {
+          num: "23",
+          title: "Chi phí sinh dịch vụ / không bảng kê tại Bệnh viện công",
+          limit: "Dịch vụ tối đa 10tr/ca · Không bảng kê tối đa 20tr/ca",
+          desc: "Áp dụng mức cao hơn giữa 2 phương án (loại trừ đẻ không đau, chiếu tia Plasma, sinh mổ chủ động/theo yêu cầu).",
+        },
+        {
+          num: "24",
+          title: "Thời hạn thông báo sự kiện tai nạn cho CTBH",
+          limit: "Trong vòng 180 ngày (theo ĐKMR) / 120 ngày (theo Lưu ý)",
+          desc: "NĐBH/người thừa kế thông báo bằng văn bản cho PTI theo mẫu thông báo tổn thất trong thời hạn quy định.",
+        },
+        {
+          num: "25",
+          title: "Thời hạn hoàn thiện Hồ sơ bồi thường (HSBT)",
+          limit: "Trong vòng 12 tháng (365 ngày)",
+          desc: "Gửi đầy đủ chứng từ yêu cầu bồi thường trong vòng 12 tháng / 365 ngày kể từ ngày tai nạn, ra viện, khám bệnh hoặc tử vong.",
+        },
+        {
+          num: "26",
+          title: "Đi khám có bệnh nhưng không có chỉ định điều trị",
+          limit: "Tối đa 1.000.000₫/năm (Thai phụ/trẻ <6t theo HĐ)",
+          desc: "Thanh toán tiền khám và cận lâm sàng thuộc phạm vi BH khi có kết luận bệnh nhưng BS không kê thuốc/điều trị.",
+        },
+        {
+          num: "27",
+          title: "Xét nghiệm tầm soát tìm ra bệnh (kết quả bình thường)",
+          limit: "Tối đa 1.000.000₫/người/năm",
+          desc: "Chi trả cận lâm sàng tầm soát khi có triệu chứng bất thường và hồ sơ có kết luận chẩn đoán cuối cùng thuộc phạm vi BH.",
+        },
+        {
+          num: "28",
+          title: "Đơn thuốc có chỉnh sửa của Bác sĩ",
+          limit: "Chấp nhận khi có xác nhận hợp lệ",
+          desc: "Xem xét giải quyết nếu đơn thuốc chỉnh sửa có dấu vuông của Khoa điều trị và/hoặc dấu tên + chữ ký nháy của bác sĩ bên cạnh nội dung sửa.",
+        },
+        {
+          num: "29",
+          title: "Miễn đơn thuốc trong thời gian nằm viện Nội trú",
+          limit: "Không yêu cầu đơn thuốc nội trú",
+          desc: "Nếu các thuốc đã liệt kê đầy đủ trên Bảng kê chi tiết viện phí của CSYT (không áp dụng cho đơn thuốc ra viện).",
+        },
+        {
+          num: "30",
+          title: "Mua thuốc đúng tên thuốc gốc nhưng khác tên thương mại",
+          limit: "Thanh toán theo hóa đơn hoặc drugbank.vn",
+          desc: "Nếu hóa đơn ghi thêm tên thuốc gốc theo chỉ định BS thì trả theo hóa đơn; nếu không ghi rõ thì trả theo giá kê đơn tra cứu tại drugbank.vn (thuốc OTC trả theo hóa đơn).",
+        },
+      ],
+    },
+    documents: {
+      sectionTag: "III · TRUNG TÂM TÀI LIỆU & BIỂU MẪU (7 FILES GỐC)",
+      title: "Tra\u00A0cứu & Tải Tài\u00A0liệu theo Đối\u00A0tượng và Nội\u00A0dung",
+      subtitle:
+        "Chọn đúng đối\u00A0tượng (Nhân\u00A0viên AHF / Tài\u00A0liệu chung) hoặc gõ từ\u00A0khóa để tìm và tải file",
+      searchPlaceholder:
+        "Tìm tài liệu: ví dụ 'sổ tay', 'claim form', 'tai nạn', 'bảo lãnh', 'blacklist', 'insmart', 'quy tắc 142'...",
+      audienceFilterLabel: "Đối tượng áp dụng:",
+      audienceFilters: {
+        all: "Tất cả tài liệu (7)",
+        employee: "Dành cho Nhân viên AHF",
+        shared: "Danh sách CSYT & Quy tắc chung",
+      },
+      categoryFilterLabel: "Nhóm nội dung:",
+      categoryFilters: {
+        all: "Tất cả chủ đề",
+        handbook: "Sổ tay BHSK (1)",
+        insmart_app: "App Insmart (1)",
+        network_blacklist: "Bảo lãnh & Blacklist (2)",
+        forms: "Biểu mẫu bồi thường (2)",
+        rules_exclusions: "Quy tắc PTI 142 (1)",
+      },
+      viewOnlineBtn: "Xem trực tiếp",
+      downloadFileBtn: "Tải file gốc",
+      noResult:
+        "Không tìm thấy tài liệu phù hợp với bộ lọc hiện tại. Vui lòng thử từ khóa khác hoặc chọn 'Tất cả tài liệu'.",
+      resetFilterBtn: "Hiển thị tất cả 7 tài liệu",
+    },
+    claims: {
+      sectionTag: "IV · HƯỚNG DẪN BẢO LÃNH & BỒI THƯỜNG",
+      title: "Quy\u00A0trình Bảo\u00A0lãnh viện\u00A0phí & Nộp hồ\u00A0sơ Bồi\u00A0thường",
+      subtitle:
+        "Sử\u00A0dụng Bảo\u00A0lãnh viện\u00A0phí trực\u00A0tiếp tại 560+ CSYT liên\u00A0kết PTI – Insmart, nộp online qua App Insmart / Email (<\u00A030\u00A0triệu\u00A0VNĐ) hoặc gửi bản\u00A0cứng về Insmart / Bolttech Việt\u00A0Nam.",
+      tabProcess: "Quy trình Bảo lãnh Viện phí (5 bước)",
+      tabDocs: "Danh mục Chứng từ Bồi thường",
+      channelsTitle: "4 Kênh Sử dụng Bảo hiểm & Nộp Hồ sơ Bồi thường",
+      channels: [
+        {
+          badge: "Kênh 1 · Không dùng tiền mặt",
+          title: "Bảo lãnh Viện phí Trực tiếp (560+ CSYT)",
+          desc: "Xuất trình Thẻ bảo hiểm điện tử (qua email hoặc trên App Insmart) + CCCD tại quầy bảo lãnh bệnh viện. Áp dụng 24/7 (trừ lễ/tết).",
+          bullets: [
+            "Một số viện (Vinmec, Việt Pháp...) có thể yêu cầu đặt cọc tùy mức độ ca bệnh",
+            "Kiểm tra kỹ chi phí thực tế đối chiếu số tiền được bảo lãnh trước khi ký chứng từ",
+            "KHÔNG áp dụng bảo lãnh cho: Tai nạn, Cấp cứu, Trợ cấp, Khám/XN trước nhập viện & tái khám sau xuất viện",
+            "Nếu bị từ chối bảo lãnh do thiếu thông tin: tự thanh toán trước và nộp HSBT sau",
+          ],
+          docLabel: "Tải Danh sách CSYT Bảo lãnh (.xlsx)",
+          docUrl: "/documents/danh-sach-bao-lanh-vien-phi-pti-insmart.xlsx",
+        },
+        {
+          badge: "Kênh 2 · Nộp Online (< 30 triệu)",
+          title: "Mobile App Insmart hoặc Mini App Zalo",
+          desc: "Đăng nhập tài khoản Insmart và nộp ảnh/scan chứng từ ngay trên điện thoại. Áp dụng giải quyết không cần bản gốc cho hồ sơ dưới 30.000.000 VNĐ.",
+          bullets: [
+            "Áp dụng bản ảnh/scan cho hồ sơ Nội trú / Ngoại trú / Nha khoa < 30.000.000 VNĐ",
+            "Chụp rõ nét đầy đủ mặt trang; hóa đơn VAT cần chụp rõ cả đường link đăng nhập",
+            "Hồ sơ >= 30 triệu hoặc trường hợp cần làm rõ: nộp bản cứng theo hướng dẫn của Insmart",
+            "Hotline Insmart: 1900 636 760 (T2–T6: 08:00–19:30 | T7: 08:00–17:30)",
+          ],
+          docLabel: "Tải Hướng dẫn App Insmart (.pdf)",
+          docUrl: "/documents/huong-dan-app-insmart.pdf",
+        },
+        {
+          badge: "Kênh 3 · Nộp qua Email (< 30 triệu)",
+          title: "Gửi Email tới tuvanhosohn@insmart.com.vn",
+          desc: "Gửi file scan/ảnh chứng từ qua email (tổng dung lượng đính kèm dưới 15 MB). Giải quyết trên bản ảnh cho hồ sơ dưới 30.000.000 VNĐ.",
+          bullets: [
+            "Tiêu đề email bắt buộc: HSYCBT - PTI - AHF - [Tên NĐBH] - 0000091/HD/CN.4.5/047-KD03/2026",
+            "Ví dụ: HSYCBT -PTI-AHF-NGUYEN VAN A-0000091/HD/CN.4.5/047-KD03/2026",
+            "Trước khi nộp, có thể gửi Bolttech kiểm tra trước (Subject: AHF – Check HSBT – Tên NĐBH)",
+            "Thời gian giải quyết: 15 ngày làm việc (hồ sơ cần xác minh: 30 ngày làm việc hoặc lâu hơn)",
+          ],
+          docLabel: "Tải Giấy Yêu cầu Bồi thường (.docx)",
+          docUrl: "/documents/giay-yeu-cau-boi-thuong-claim-form.docx",
+        },
+        {
+          badge: "Kênh 4 · Hồ sơ Bản cứng",
+          title: "Gửi trực tiếp về Insmart hoặc Bolttech",
+          desc: "Áp dụng cho hồ sơ từ 30.000.000 VNĐ trở lên, hồ sơ Tai nạn / Tử vong hoặc khi CTBH yêu cầu bổ sung bản gốc.",
+          bullets: [
+            "Insmart HN: Tầng 25 Ngọc Khánh Plaza, Số 1 Phạm Huy Thông, Giảng Võ, Hà Nội",
+            "Insmart HCM: Tầng 8–9, Số 1 Đinh Lễ, Phường Xóm Chiếu, TP.HCM",
+            "Bolttech HN: Mr Hùng Chiến (0838 830 038) – Tầng 11 Tòa nhà Harec, 4A Láng Hạ",
+            "Bolttech HCM: Ms Thuyết (0967 740 239) – Tầng 3 Tòa nhà An Khánh, 63 Phạm Ngọc Thạch",
+          ],
+          docLabel: "Tải Mẫu Biên bản Tai nạn (.doc)",
+          docUrl: "/documents/mau-bien-ban-tai-nan-pti.doc",
+        },
+      ],
+      decreeWarningTitle: "LƯU Ý ĐẶC BIỆT VỀ XUẤT HÓA ĐƠN VAT THEO NGHỊ ĐỊNH 70/2025/NĐ-CP",
+      decreeWarningDesc:
+        "Theo Nghị định 70/2025/NĐ-CP (hiệu lực từ 01/06/2025): Hóa đơn VAT mua thuốc / khám chữa bệnh bắt buộc phải xuất NGAY TRONG NGÀY phát sinh điều trị Ngoại trú / ngày ra viện / ngày mua thuốc (thuốc mua trong vòng 5 ngày từ ngày kê đơn). Với BV công cấp mã QR tự xuất hóa đơn (như BV ĐH Y HN), cần quét mã QR và bấm 'Xuất hóa đơn' ngay trong ngày. Nếu lỗi hệ thống, phải thử lại trong ngày và chụp ảnh màn hình lỗi kèm thiết bị khác hiển thị ngày giờ.",
+      lookupTitle: "Tra cứu nhanh trước khi đi khám",
+      lookupSubtitle: "Kiểm tra mạng lưới bảo lãnh và danh sách loại trừ trước khi sử dụng dịch vụ:",
+      lookupLinks: [
+        {
+          title: "Danh sách Cơ sở Y tế Bảo lãnh Viện phí PTI – Insmart (26/11/2026)",
+          desc: "560+ bệnh viện, phòng khám bảo lãnh trực tiếp tại Việt Nam (file Excel song ngữ).",
+          url: "/documents/danh-sach-bao-lanh-vien-phi-pti-insmart.xlsx",
+          type: "XLSX",
+        },
+        {
+          title: "Danh sách CSYT Không Chi trả Bảo hiểm (Blacklist 13/11/2026)",
+          desc: "43 hệ thống phòng khám, nha khoa bị từ chối chi trả bảo hiểm trên toàn quốc.",
+          url: "/documents/danh-sach-csyt-tu-choi-chi-tra-blacklist.xlsx",
+          type: "WARNING",
+        },
+        {
+          title: "Hướng dẫn Sử dụng Dịch vụ & App Insmart (62 trang)",
+          desc: "Chi tiết cài đặt App Insmart, Mini App Zalo, bảo lãnh viện phí và nộp HSBT online.",
+          url: "/documents/huong-dan-app-insmart.pdf",
+          type: "PDF",
+        },
+        {
+          title: "Sổ tay Bảo hiểm Sức khỏe & Tai nạn AHF (29 trang)",
+          desc: "Toàn bộ bảng quyền lợi, thời gian chờ, 30 ĐKMR và hướng dẫn hồ sơ bồi thường.",
+          url: "/documents/so-tay-bao-hiem-ahf.pdf",
+          type: "PDF",
+        },
+      ],
+      formsTitle: "Biểu\u00A0mẫu Bồi\u00A0thường & Quy\u00A0tắc PTI cần\u00A0tải",
+      formsSubtitle: "Tải trực tiếp các biểu mẫu Word (.doc / .docx) và Quy tắc PTI",
+      formsLinks: [
+        {
+          title: "Giấy yêu\u00A0cầu bồi\u00A0thường (Claim\u00A0Form)",
+          subBadge: "Song ngữ Việt – Anh",
+          desc: "Điền đầy đủ thông tin NĐBH, Số HĐ 0000091/HD/CN.4.5/047-KD03/2026, TK ngân hàng (miễn dấu Công ty).",
+          url: "/documents/giay-yeu-cau-boi-thuong-claim-form.docx",
+          type: "DOCX",
+        },
+        {
+          title: "Biên\u00A0bản tai\u00A0nạn thân\u00A0thể (PTI)",
+          subBadge: "Bắt buộc khi Tai nạn",
+          desc: "Khai báo thời gian, địa điểm, nguyên nhân, hậu quả tai nạn (sinh hoạt, giao thông, lao động).",
+          url: "/documents/mau-bien-ban-tai-nan-pti.doc",
+          type: "DOC",
+        },
+        {
+          title: "Quy\u00A0tắc Bảo\u00A0hiểm Sức\u00A0khỏe Bán Nhóm (142/QĐ-PTI)",
+          subBadge: "46 trang · Văn bản pháp lý",
+          desc: "Quy tắc gốc của PTI về điều kiện, phạm vi và các điểm loại trừ bảo hiểm.",
+          url: "/documents/quy-tac-142-bhsk-pti.pdf",
+          type: "PDF",
+        },
+      ],
+      downloadBtn: "Tải về",
+      quickTipLead: "Mẹo nhanh:",
+      quickTipTextBefore: "Bạn có thể hỏi trực tiếp",
+      quickTipLink: "Trợ lý tư vấn AI",
+      quickTipTextAfter:
+        "tên bệnh viện bạn định khám để kiểm tra nhanh có thuộc mạng lưới bảo lãnh hay nằm trong Blacklist không.",
+    },
+    notes: {
+      sectionTag: "V · LƯU Ý QUAN TRỌNG & ĐIỀU KHOẢN LOẠI TRỪ",
+      title: "10\u00A0Lưu\u00A0ý Thiết\u00A0yếu để Hồ\u00A0sơ Được Chi\u00A0trả Tối\u00A0đa",
+      subtitle:
+        "Nắm vững các quy\u00A0định dưới đây giúp Cán\u00A0bộ nhân\u00A0viên AIDS\u00A0Healthcare\u00A0Foundation tránh bị từ\u00A0chối hoặc yêu\u00A0cầu bổ\u00A0sung chứng\u00A0từ:",
+      blacklistUrl: "/documents/danh-sach-csyt-tu-choi-chi-tra-blacklist.xlsx",
+      items: [
+        {
+          bold: "1. Tuyệt đối tránh 43 CSYT trong Danh sách Blacklist:",
+          text: "CTBH không chi trả mọi chi phí phát sinh nếu NĐBH khám/điều trị/mua thuốc tại các cơ sở trong ",
+          linkText: "Danh sách Blacklist 13/11/2026 (43 hệ thống CSYT)",
+          afterLink: " (bao gồm các chi nhánh liên quan thuộc cùng hệ thống).",
+        },
+        {
+          bold: "2. Hóa đơn VAT xuất ngay trong ngày (Nghị định 70/2025/NĐ-CP):",
+          text: "Mọi chi phí phát sinh (kể cả dưới 200.000₫) đều cần hóa đơn VAT ghi đúng tên & địa chỉ NĐBH (để trống tên đơn vị & MST). Hóa đơn phải xuất NGAY TRONG NGÀY điều trị / ra viện / mua thuốc (thuốc mua trong vòng 5 ngày từ ngày kê toa).",
+        },
+        {
+          bold: "3. Nhận biết Thuốc vs. Thực phẩm chức năng / Mỹ phẩm:",
+          text: "Dựa vào số đăng ký trên bao bì: THUỐC có ký hiệu VN / V / VD / VS; Thực phẩm chức năng có ký hiệu YT-CNTC (không được BH); Mỹ phẩm có ký hiệu CBMP (chỉ được BH dược mỹ phẩm tối đa 500k/năm theo ĐKMR 19).",
+        },
+        {
+          bold: "4. Ghi rõ triệu chứng khi đi khám & nhổ răng khôn:",
+          text: "Nếu tự đi khám khi hết hạn mức KSK định kỳ, cần ghi rõ triệu chứng (mệt, đau đầu...) thay vì ghi 'Khám tổng quát/định kỳ'. Khi nhổ răng khôn/số 8 phải ghi rõ triệu chứng như 'răng viêm/sưng đau', không ghi 'nhổ theo yêu cầu'.",
+        },
+        {
+          bold: "5. Khám có bệnh nhưng BS không kê đơn thuốc (ĐKMR 26):",
+          text: "Được chi trả tối đa 1.000.000₫/năm (thai phụ & trẻ <6 tuổi theo HĐ). Nếu đã dùng hết hạn mức này, nên đề nghị BS kê 1 đơn thuốc điều trị (không phải vitamin/TPCN) để hoàn thiện hồ sơ và không cần mua thuốc theo đơn.",
+        },
+        {
+          bold: "6. Sinh mổ & Kết hợp BHYT khi điều trị tốn kém:",
+          text: "Trường hợp sinh mổ bắt buộc phải có Nguyên nhân chỉ định phẫu thuật lấy thai trên hồ sơ bệnh án. Với các ca Nội trú & Phẫu thuật tốn kém, nên kết hợp BHYT Nhà nước để tối đa hóa quyền lợi chi trả.",
+        },
+        {
+          bold: "7. Quy định số ngày thuốc (Thông tư 25/2025/TT-BYT):",
+          text: "Bệnh thông thường chỉ bồi thường tối đa 30 ngày thuốc. Chỉ các bệnh thuộc danh mục Bệnh cần điều trị dài ngày của Bộ Y tế mới được thanh toán tối đa 90 ngày thuốc theo kê đơn.",
+        },
+        {
+          bold: "8. Định nghĩa 'Một lần khám' & Tái khám:",
+          text: "Khám 1 chuyên khoa nhiều lần trong ngày tại 1 hoặc nhiều CSYT tính là 1 lần khám. Nếu phải khám thêm chuyên khoa khác trong cùng CSYT, mỗi khoa được tính là 1 lần khám. Tái khám sau đó theo chỉ định BS (dù kết quả bình thường) tính là lần khám mới.",
+        },
+        {
+          bold: "9. Lưu ý tại Bệnh viện công & Chụp lại Bảng kê:",
+          text: "Tại BV công, bảng kê chi tiết viện phí có thể bị thu lại sau khi đóng tiền — hãy photo/chụp ảnh lại trước khi nộp. Bệnh nhân ung thư/chạy thận cần có giấy ra viện/xác nhận nằm viện, bảng kê thể hiện tiền giường để hưởng quyền lợi nội trú.",
+        },
+        {
+          bold: "10. Các điểm loại trừ chính (Mục V Sổ tay & Quy tắc 142):",
+          text: "Không bảo hiểm cho: sử dụng rượu bia/chất kích thích; vi phạm pháp luật/ATLĐ; bệnh tâm thần/rối loạn giấc ngủ/stress; bệnh bẩm sinh/di truyền; thẩm mỹ (implant, răng sứ...); kiểm soát cân nặng; vô sinh/KHHGĐ; điều trị chưa được thử nghiệm lâm sàng.",
+        },
+      ],
+    },
+    contact: {
+      sectionTag: "VI · LIÊN HỆ & ĐỘI NGŨ HỖ TRỢ",
+      title: "Đội ngũ Chuyên viên Hỗ trợ AHF — Bolttech & Insmart",
+      subtitle:
+        "Liên hệ trực tiếp để được kiểm tra trước hồ sơ bồi thường (Subject: AHF – Check HSBT – Tên NĐBH), giải đáp quyền lợi hợp đồng hoặc hỗ trợ bảo lãnh:",
+      col1Title: "Quản lý Hợp đồng & Hotline TPA",
+      col2Title: "Kiểm tra & Hỗ trợ Bồi thường (Bolttech)",
+      col3Title: "Địa chỉ Gửi Hồ sơ Bản cứng",
+      northRegion: "Khu vực Hà Nội / Miền Bắc",
+      southRegion: "Khu vực TP.HCM / Miền Nam",
+      hanoiOffice: "Hà Nội (Bolttech & Insmart)",
+      hcmOffice: "TP.HCM (Bolttech & Insmart)",
+      recipientPrefix: "Chuyên viên phụ trách:",
+      hanoiAddress:
+        "Bolttech: P3, Tầng 11, Tòa nhà Harec, 4A Láng Hạ, Giảng Võ, Hà Nội · Insmart: Tầng 25 Ngọc Khánh Plaza, 1 Phạm Huy Thông, Giảng Võ, Hà Nội",
+      hcmAddress:
+        "Bolttech: Tầng 3, Tòa nhà An Khánh, 63 Phạm Ngọc Thạch, Xuân Hòa, TP.HCM · Insmart: Tầng 8–9, Số 1 Đinh Lễ, Xóm Chiếu, TP.HCM",
+      ctaTitle: "Cần tra\u00A0cứu nhanh? Hỏi trợ\u00A0lý AI ngay",
+      ctaDesc: "",
+      suggestedQuestions: [
+        "Quyền lợi Nội trú, Ngoại trú và Thai sản của nhân viên AHF chi trả thế nào?",
+        "Hồ sơ bồi thường dưới 30 triệu nộp qua App Insmart hoặc Email cần giấy tờ gì?",
+        "Quy định xuất hóa đơn VAT trong ngày theo Nghị định 70/2025/NĐ-CP là gì?",
+        "Danh sách cơ sở y tế nằm trong Blacklist không được chi trả bảo hiểm?",
+        "30 Điều khoản mở rộng của hợp đồng AHF gồm những ưu đãi nào?",
+        "Cho tôi xin link tải Giấy yêu cầu bồi thường và Biên bản tai nạn?",
+      ],
+      openChatBtn: "Mở khung chat Trợ lý AI 24/7",
+      hotlinePrefix: "Hotline TPA Insmart (Bảo lãnh & Bồi thường):",
+    },
+    chatbot: {
+      headerTitle: "Trợ lý AI",
+      headerSub: "",
+      welcomeMsg:
+        "Xin chào! Tôi là **Trợ lý AI của Bolttech Việt Nam** phụ trách chương trình bảo hiểm **AIDS Healthcare Foundation (AHF)** kỳ **13/12/2026 – 12/12/2027** (Số HĐ `0000091/HD/CN.4.5/047-KD03/2026`).\n\nTôi đã được nạp toàn bộ **7 tài liệu gốc** của chương trình:\n- Quyền lợi **Nhân viên AHF** (Sinh mạng, Tai nạn, Nội trú, Thai sản, Ngoại trú, Nha khoa, KSK)\n- **30 Điều khoản mở rộng** & Quy định thời gian chờ\n- Hướng dẫn **App Insmart / Zalo Mini App** & Bồi thường (< 30 triệu)\n- Tra cứu **560+ CSYT bảo lãnh** & **43 CSYT Blacklist**\n- Link tải trực tiếp Sổ tay, Claim Form, Biên bản tai nạn, Quy tắc 142",
+      inputPlaceholder: "Hỏi quyền lợi AHF, bảo lãnh Insmart, hóa đơn VAT, tải biểu mẫu...",
+      sendBtn: "Gửi",
+      thinking: "Đang tra cứu tài liệu bảo hiểm AHF...",
+      quickPromptsLabel: "Câu hỏi thường gặp:",
+      clearChat: "Làm mới hội thoại",
+    },
+    footer: {
+      copyright:
+        "Bản quyền © 2026 Bolttech Việt Nam · Cổng thông tin Bảo hiểm Sức khỏe & Tai nạn AIDS Healthcare Foundation (2026 – 2027)",
+      backToTop: "Lên đầu trang ↑",
+    },
+  },
+  en: {
+    brand: {
+      company: "Bolttech Vietnam",
+      clientSub: "AIDS Healthcare Foundation · 2026 – 2027",
+      skipToContent: "Skip to main content",
+    },
+    nav: {
+      general: "Overview",
+      benefits: "Employee Benefits",
+      documents: "Document Hub (7)",
+      claims: "Claims & Insmart",
+      notes: "Notes & Exclusions",
+      contact: "Contact",
+      admin: "Admin",
+      lookupDocsBtn: "Search & Download Docs",
+    },
+    hero: {
+      badge: "HEALTH & PERSONAL ACCIDENT INSURANCE · 13/12/2026 – 12/12/2027",
+      title: "AIDS Healthcare Foundation Health & Accident Insurance Portal",
+      btnBenefits: "Explore Benefits",
+      btnDocuments: "7 Documents & Forms Hub",
+      btnClaims: "Claims Guide",
+      btnChat: "Ask 24/7 AI Advisor",
+    },
+    general: {
+      sectionTag: "I · POLICY OVERVIEW & WAITING PERIODS",
+      title: "AHF Group Health & Personal Accident Policy",
+      policyBadge: "PTI GIA DINH · INSMART · BOLTTECH",
+      items: [
+        {
+          label: "POLICYHOLDER",
+          value: "AIDS Healthcare Foundation",
+          sub: "Dedicated Program for AHF Employees",
+        },
+        {
+          label: "POLICY NO.",
+          value: "0000091/HD/CN.4.5/047-KD03/2026",
+          sub: "PTI Gia Dinh · TPA Insmart · Advised by Bolttech",
+        },
+        {
+          label: "POLICY PERIOD",
+          value: "13/12/2026 – 12/12/2027",
+          sub: "12 months (both days inclusive)",
+        },
+        {
+          label: "GEOGRAPHICAL SCOPE",
+          value: "Vietnam",
+          sub: "Applicable across all policy benefits",
+        },
+      ],
+      highlightsTitle: "Key Highlights of the AHF Employee Program (2026 – 2027)",
+      highlightsSubtitle:
+        "Comprehensive benefits and tailored policy extensions for AIDS Healthcare Foundation employees:",
+      highlights: [
+        {
+          tag: "Life & Personal Accident",
+          title: "Life 100M VND · Accident up to 500M VND/year",
+          desc: "Accidental medical expenses up to 105,000,000 VND/year (including 300,000 VND/case emergency taxi) and 5,000,000 VND Education Support Fund.",
+        },
+        {
+          tag: "Inpatient & Maternity",
+          title: "Inpatient 210M VND/year · Maternity 50M VND/year",
+          desc: "Standard single room up to 10,500,000 VND/day (max 60 days), surgery covered in full up to 210M VND, hospital cash allowance 210k–420k VND/day.",
+        },
+        {
+          tag: "Outpatient, Dental & Checkup",
+          title: "Outpatient 20M · Dental 6M · Health Check 2.7M–3.2M",
+          desc: "Outpatient limit 6,000,000 VND/visit (unlimited visits/year). 90% refund on unused Annual Health Checkup balance.",
+        },
+        {
+          tag: "30 Policy Extensions",
+          title: "Flexible Documentation & Extended Coverage",
+          desc: "Company stamp waived on Claim Form, public hospital barcode prescriptions accepted without stamp, therapeutic vitamins (200k), saline (200k), dermatological cosmeceuticals (500k).",
+        },
+      ],
+      waitingTitle: "Eligibility & Waiting Periods",
+      waitingSubtitle:
+        "Note: Employees continuously insured for 1 full year under the prior policy have waiting periods WAIVED. Mid-term joiners continue their waiting period from the 2025–2026 policy.",
+      waitingCols: {
+        criteria: "Policy Rule",
+        detail: "AHF Employee Program (2026 – 2027)",
+      },
+      waitingRows: [
+        {
+          criteria: "Eligible Age & Enrollment",
+          detail:
+            "AHF employees with valid labor/probation contracts, aged 15 days to 65 years; free from mental illness, leprosy, epilepsy, and >=80% permanent disability.",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Accidents",
+          detail: "Waived (0 days)",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Common Illness / Dental / Routine Prenatal Checkup",
+          detail: "30 days (for new first-time enrollees in 2026)",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Special & Pre-existing Conditions",
+          detail: "365 days (Waived if insured for 1 full year in prior term)",
+          highlightDiff: true,
+        },
+        {
+          criteria: "Maternity Complications",
+          detail: "60 days (Waived if insured for 1 full year in prior term)",
+          highlightDiff: true,
+        },
+        {
+          criteria: "Childbirth (Maternity)",
+          detail: "270 days (Waived if insured for 1 full year in prior term)",
+          highlightDiff: true,
+        },
+        {
+          criteria: "Death / PTD due to Common Illness",
+          detail: "30 days",
+          highlightDiff: false,
+        },
+        {
+          criteria: "Death / PTD due to Special/Pre-existing/Maternity",
+          detail: "270 days",
+          highlightDiff: true,
+        },
+      ],
+    },
+    benefits: {
+      sectionTag: "II · DETAILED BENEFIT SCHEDULES",
+      title: "AHF Employee Coverage & 30 Special Extensions",
+      subtitle:
+        "Inspect complete limits for Life, Accident, Inpatient, Maternity, Outpatient, Dental, Annual Health Checkup, and all 30 Policy Extensions.",
+      colBenefit: "Benefit Category",
+      colLimit: "Limit & Terms (AHF Employees)",
+      tabs: {
+        overview: "Life & Accident",
+        inpatient: "Inpatient & Maternity",
+        outpatient: "Outpatient, Dental & Checkup",
+        extensions: "30 Policy Extensions",
+      },
+      downloadHandbook: "Download AHF Handbook (.pdf)",
+      extensionsTitle: "30 Special Policy Extensions for AHF",
+      extensionsSubtitle:
+        "All 30 custom extensions negotiated for AIDS Healthcare Foundation employees:",
+      extensionsList: [
+        { num: "01", title: "Continuous Coverage Clause", limit: "Waiting period continuity", desc: "Continuously covers health & accident benefits from prior PTI policy; upgrades apply waiting period only to the difference." },
+        { num: "02", title: "Food, Drink & Toxic Gas Poisoning", limit: "Covered under Accident (2.1B VND aggregate)", desc: "Treats poisoning events as accidents under Personal Accident benefits." },
+        { num: "03", title: "Strike, Riot & Civil Commotion", limit: "Covered", desc: "Extends coverage to risks arising from strikes, riots, and civil commotion." },
+        { num: "04", title: "Unprovoked Assault & Murder Attempt", limit: "Covered", desc: "Covers death, disability, or medical costs from unprovoked assault without insured's involvement." },
+        { num: "05", title: "Traditional Medicine & Chiropractic", limit: "Covered per policy limits", desc: "Covers legal traditional medicine and bone/joint manipulation treatment." },
+        { num: "06", title: "Minerals, Vitamins & Tonics", limit: "Up to 200,000 VND/year", desc: "Prescribed drugs registered as medicine by MOH; days of use must not exceed primary medication." },
+        { num: "07", title: "Sterima, Xisat, Humer, NaCl Nasal Sprays", limit: "Up to 200,000 VND/year", desc: "Reimbursed when prescribed by a doctor." },
+        { num: "08", title: "Biochemical & Metabolic Abnormalities", limit: "Per policy limits", desc: "Covers hyperlipidemia, elevated liver enzymes, hypocalcemia, and similar conditions." },
+        { num: "09", title: "Longo Hemorrhoid Stapler", limit: "70/30 Co-insurance", desc: "Insurer pays 70%, Insured pays 30% for covered hemorrhoid surgery." },
+        { num: "10", title: "Long-term Illness Medication", limit: "Up to 90 days per prescription", desc: "Applies to MOH-listed long-term diseases (common illnesses max 30 days)." },
+        { num: "11", title: "Waived Drug Invoice if Not Claimed", limit: "No invoice required", desc: "No drug invoice required for outpatient visits if no medication is purchased or claimed." },
+        { num: "12", title: "Employee Receiving Claim on Behalf of Dependent", limit: "Direct transfer to Employee", desc: "Actual medical expenses transferred directly to the Employee per Claim Form." },
+        { num: "13", title: "Waived Stamp on Public Hospital Prescriptions", limit: "Barcode printouts accepted", desc: "Accepted when printed from hospital system with matching barcode, patient ID, and stamped medical records." },
+        { num: "14", title: "Waived Policyholder Stamp on Claim Form", limit: "No company stamp needed", desc: "Exempted except for Death / Permanent Disability claims." },
+        { num: "15", title: "Waived Itemized Breakdown at Public Hospitals", limit: "Inpatient < 2M · Outpatient < 500k VND", desc: "No itemized hospital breakdown required below these thresholds at public hospitals." },
+        { num: "16", title: "Hepatitis A/B/C, Tuberculosis, Malaria, Gynecology/Andrology", limit: "Covered per policy limits", desc: "Covered when the insured event falls within policy scope." },
+        { num: "17", title: "Annual Health Checkup Refund", limit: "90% refund of unused balance", desc: "90% of remaining Health Checkup limit refunded if unused or partially used." },
+        { num: "18", title: "Medication Prescribed During Health Checkup", limit: "Covered", desc: "Covers prescribed medication if an illness is diagnosed during routine checkup." },
+        { num: "19", title: "Cosmeceuticals & Acne Treatment", limit: "Cosmeceuticals max 500,000 VND/year", desc: "Covers therapeutic dermatology (e.g., Cetaphil for eczema) and prescribed acne antibiotics/cleansers." },
+        { num: "20", title: "Flexible Stamps at Public Hospitals", limit: "Flexible acceptance", desc: "Accepts stamped medical book + stamped prescription, or stamped medical records + barcoded system prescription." },
+        { num: "21", title: "Waived Lab/Imaging Referral Slip", limit: "No separate referral needed", desc: "Covered when tests/imaging are clinically necessary and aligned with MOH protocols." },
+        { num: "22", title: "On-Demand / After-Hours Surgery at Public Hospitals", limit: "Up to 5,000,000 VND/surgery", desc: "Covers on-demand surgery fees at public hospitals (excluding international departments)." },
+        { num: "23", title: "Public Hospital Service / Unitemized Delivery", limit: "Service max 10M · Unitemized max 20M VND", desc: "Pays the higher of the two options (excludes painless delivery, plasma, elective C-section)." },
+        { num: "24", title: "Accident Notification Deadline", limit: "180 days (Extension) / 120 days (Notes)", desc: "Written notice to PTI using accident notification form within deadline." },
+        { num: "25", title: "Claim Submission Deadline", limit: "Within 12 months (365 days)", desc: "Submit all claim documents within 12 months / 365 days from event date." },
+        { num: "26", title: "Diagnosed Illness Without Treatment Prescription", limit: "Max 1,000,000 VND/year", desc: "Covers consultation & lab tests when illness is diagnosed without prescribed treatment (pregnant/under-6s per policy)." },
+        { num: "27", title: "Screening Tests with Normal Results", limit: "Max 1,000,000 VND/person/year", desc: "Covers diagnostic screening when abnormal symptoms are recorded and final diagnosis is covered." },
+        { num: "28", title: "Amended Prescriptions", limit: "Accepted with valid countersign", desc: "Accepted with department square stamp and/or doctor's name stamp + initials next to the edit." },
+        { num: "29", title: "Waived Inpatient Prescription", limit: "Hospital breakdown sufficient", desc: "Not required during inpatient stay if drugs are listed on itemized hospital bill (excludes discharge Rx)." },
+        { num: "30", title: "Generic Equivalent Brand Substitution", limit: "Paid per invoice or drugbank.vn", desc: "Paid per invoice if generic name is noted, or per MOH drugbank.vn reference price; OTC drugs paid per invoice." },
+      ],
+    },
+    documents: {
+      sectionTag: "III · DOCUMENT & FORM CENTER (7 OFFICIAL FILES)",
+      title: "Search & Download Policy Documents by Audience and Topic",
+      subtitle:
+        "Filter by audience (AHF Employees / Shared Resources) or search by keyword to view and download files",
+      searchPlaceholder:
+        "Search documents: e.g., 'handbook', 'claim form', 'accident', 'direct billing', 'blacklist', 'insmart', 'rule 142'...",
+      audienceFilterLabel: "Target Audience:",
+      audienceFilters: {
+        all: "All Documents (7)",
+        employee: "AHF Employees Only",
+        shared: "Hospitals & Policy Rules",
+      },
+      categoryFilterLabel: "Topic:",
+      categoryFilters: {
+        all: "All Topics",
+        handbook: "Insurance Handbook (1)",
+        insmart_app: "Insmart App (1)",
+        network_blacklist: "Direct Billing & Blacklist (2)",
+        forms: "Claim Forms (2)",
+        rules_exclusions: "PTI Rule 142 (1)",
+      },
+      viewOnlineBtn: "View Online",
+      downloadFileBtn: "Download File",
+      noResult:
+        "No matching documents found. Please try another keyword or select 'All Documents'.",
+      resetFilterBtn: "Show All 7 Documents",
+    },
+    claims: {
+      sectionTag: "IV · DIRECT BILLING & CLAIMS GUIDE",
+      title: "Hospital Direct Billing & Claim Submission Process",
+      subtitle:
+        "Use cashless Direct Billing at 560+ PTI – Insmart network hospitals, submit online via Insmart App / Email (< 30M VND), or send hard copies to Insmart / Bolttech Vietnam.",
+      tabProcess: "Direct Billing Process (5 Steps)",
+      tabDocs: "Required Claim Documents",
+      channelsTitle: "4 Ways to Use Insurance & Submit Claims",
+      channels: [
+        {
+          badge: "Channel 1 · Cashless",
+          title: "Direct Billing Network (560+ Facilities)",
+          desc: "Present your e-Insurance Card (email or Insmart App) + National ID at the hospital's direct billing counter. Available 24/7 (except public holidays).",
+          bullets: [
+            "Some hospitals (Vinmec, FV...) may require a deposit depending on case severity",
+            "Verify actual charges against guaranteed amounts before signing discharge papers",
+            "Direct Billing EXCLUDES: Accidents, Emergency, Allowances, Pre/Post-hospitalization visits",
+            "If direct billing is declined due to missing info: pay upfront and submit a reimbursement claim",
+          ],
+          docLabel: "Download Direct Billing List (.xlsx)",
+          docUrl: "/documents/danh-sach-bao-lanh-vien-phi-pti-insmart.xlsx",
+        },
+        {
+          badge: "Channel 2 · Online App (< 30M)",
+          title: "Insmart Mobile App or Zalo Mini App",
+          desc: "Log in to your Insmart account and upload photos/scans directly. No hard copies required for claims under 30,000,000 VND.",
+          bullets: [
+            "Photo/scan accepted for Inpatient / Outpatient / Dental claims < 30,000,000 VND",
+            "Ensure clear photos of all pages; VAT invoices must clearly show the lookup link",
+            "Claims >= 30M VND or under verification require hard-copy submission",
+            "Insmart Hotline: 1900 636 760 (Mon–Fri 08:00–19:30 | Sat 08:00–17:30)",
+          ],
+          docLabel: "Download Insmart App Guide (.pdf)",
+          docUrl: "/documents/huong-dan-app-insmart.pdf",
+        },
+        {
+          badge: "Channel 3 · Email (< 30M)",
+          title: "Email to tuvanhosohn@insmart.com.vn",
+          desc: "Send scanned/photographed documents via email (attachments under 15 MB). Photo/scan accepted for claims under 30,000,000 VND.",
+          bullets: [
+            "Required Subject: HSYCBT - PTI - AHF - [Insured Name] - 0000091/HD/CN.4.5/047-KD03/2026",
+            "Example: HSYCBT -PTI-AHF-NGUYEN VAN A-0000091/HD/CN.4.5/047-KD03/2026",
+            "Pre-check with Bolttech first via email (Subject: AHF – Check HSBT – Insured Name)",
+            "Turnaround time: 15 working days (30+ working days if verification is needed)",
+          ],
+          docLabel: "Download Claim Form (.docx)",
+          docUrl: "/documents/giay-yeu-cau-boi-thuong-claim-form.docx",
+        },
+        {
+          badge: "Channel 4 · Hard Copy",
+          title: "Submit Hard Copies to Insmart or Bolttech",
+          desc: "Required for claims >= 30,000,000 VND, Accident / Death claims, or when originals are requested for clarification.",
+          bullets: [
+            "Insmart HN: 25th Flr, Ngoc Khanh Plaza, 1 Pham Huy Thong, Giang Vo, Hanoi",
+            "Insmart HCM: 8–9th Flr, 1 Dinh Le, Xom Chieu Ward, HCMC",
+            "Bolttech HN: Mr Hung Chien (0838 830 038) – 11th Flr, Harec Bldg, 4A Lang Ha",
+            "Bolttech HCM: Ms Thuyet (0967 740 239) – 3rd Flr, An Khanh Bldg, 63 Pham Ngoc Thach",
+          ],
+          docLabel: "Download Accident Report (.doc)",
+          docUrl: "/documents/mau-bien-ban-tai-nan-pti.doc",
+        },
+      ],
+      decreeWarningTitle: "IMPORTANT: SAME-DAY VAT INVOICE RULE (DECREE 70/2025/NĐ-CP)",
+      decreeWarningDesc:
+        "Under Government Decree 70/2025/NĐ-CP (effective 01/06/2025): VAT invoices for outpatient visits, hospital discharge, and medication MUST be issued ON THE EXACT SAME DAY of treatment/discharge/purchase (medication within 5 days of prescription). If a public hospital issues a QR code for self-service invoicing, scan and click 'Issue Invoice' on the same day. If the system errors, retry the same day and capture a screenshot with another device showing the date/time.",
+      lookupTitle: "Quick Pre-Visit Check",
+      lookupSubtitle: "Verify direct billing network and excluded facilities before your visit:",
+      lookupLinks: [
+        {
+          title: "PTI – Insmart Direct Billing List (Updated 26/11/2026)",
+          desc: "560+ direct billing hospitals & clinics in Vietnam (bilingual Excel).",
+          url: "/documents/danh-sach-bao-lanh-vien-phi-pti-insmart.xlsx",
+          type: "XLSX",
+        },
+        {
+          title: "Excluded Healthcare Facilities List (Blacklist 13/11/2026)",
+          desc: "43 clinic & dental systems excluded from insurance reimbursement nationwide.",
+          url: "/documents/danh-sach-csyt-tu-choi-chi-tra-blacklist.xlsx",
+          type: "WARNING",
+        },
+        {
+          title: "Insmart Services & App User Guide (62 pages)",
+          desc: "Step-by-step guide for Insmart App, Zalo Mini App, Direct Billing, and Claims.",
+          url: "/documents/huong-dan-app-insmart.pdf",
+          type: "PDF",
+        },
+        {
+          title: "AHF Health & Accident Handbook (29 pages)",
+          desc: "Complete benefit limits, waiting periods, 30 extensions, and claim documents.",
+          url: "/documents/so-tay-bao-hiem-ahf.pdf",
+          type: "PDF",
+        },
+      ],
+      formsTitle: "Claim Forms & PTI Policy Rules",
+      formsSubtitle: "Direct download for Word forms (.doc / .docx) and PTI Policy Rules",
+      formsLinks: [
+        {
+          title: "Insurance Claim Form",
+          subBadge: "Bilingual VI – EN",
+          desc: "Fill in Insured details, Policy No. 0000091/HD/CN.4.5/047-KD03/2026, Bank Account (Company stamp waived).",
+          url: "/documents/giay-yeu-cau-boi-thuong-claim-form.docx",
+          type: "DOCX",
+        },
+        {
+          title: "PTI Personal Accident Report",
+          subBadge: "Required for Accidents",
+          desc: "Record time, place, cause, and consequence of daily, traffic, or work accidents.",
+          url: "/documents/mau-bien-ban-tai-nan-pti.doc",
+          type: "DOC",
+        },
+        {
+          title: "PTI Group Health Policy Rules (142/QĐ-PTI)",
+          subBadge: "46 pages · Legal Wording",
+          desc: "Official PTI policy wording on terms, coverage scope, and exclusions.",
+          url: "/documents/quy-tac-142-bhsk-pti.pdf",
+          type: "PDF",
+        },
+      ],
+      downloadBtn: "Download",
+      quickTipLead: "Quick Tip:",
+      quickTipTextBefore: "Ask our",
+      quickTipLink: "AI Insurance Advisor",
+      quickTipTextAfter:
+        "about any hospital or clinic name to check if it supports direct billing or is on the Blacklist.",
+    },
+    notes: {
+      sectionTag: "V · IMPORTANT NOTES & EXCLUSIONS",
+      title: "10 Essential Rules to Maximize Claim Approval",
+      subtitle:
+        "Follow these guidelines to help AIDS Healthcare Foundation employees avoid claim rejections or missing-document delays:",
+      blacklistUrl: "/documents/danh-sach-csyt-tu-choi-chi-tra-blacklist.xlsx",
+      items: [
+        {
+          bold: "1. Avoid all 43 Blacklisted Healthcare Systems:",
+          text: "No expenses will be reimbursed if treated or purchasing medicine at facilities on the ",
+          linkText: "Blacklist (updated 13/11/2026)",
+          afterLink: " (including all related branches).",
+        },
+        {
+          bold: "2. Same-Day VAT Invoices (Decree 70/2025/NĐ-CP):",
+          text: "Every expense (even under 200,000 VND) requires a VAT invoice with the Insured's exact name & address (leave company name & tax ID blank), issued ON THE SAME DAY of treatment/discharge/drug purchase.",
+        },
+        {
+          bold: "3. Distinguish Medicines vs. Supplements / Cosmetics:",
+          text: "Check registration numbers: Medicines (VN / V / VD / VS); Supplements (YT-CNTC - not covered); Cosmetics (CBMP - only therapeutic cosmeceuticals up to 500k/year under Ext. 19).",
+        },
+        {
+          bold: "4. State Symptoms Clearly (Including Wisdom Tooth Extraction):",
+          text: "If visiting after exhausting your Health Checkup limit, state symptoms (fatigue, headache...) rather than 'Routine Checkup'. For wisdom tooth extraction, record symptoms like 'inflamed/painful tooth', not 'elective extraction'.",
+        },
+        {
+          bold: "5. Diagnosed Illness Without Prescription (Ext. 26):",
+          text: "Covered up to 1,000,000 VND/year. If exhausted, ask the doctor for a treatment prescription (not vitamins/supplements) to complete the file without needing to buy the medication.",
+        },
+        {
+          bold: "6. C-Section Reason & Combining State Health Insurance (BHYT):",
+          text: "C-section records must state the medical indication for surgery. For costly inpatient/surgical cases, combine BHYT to maximize total reimbursement.",
+        },
+        {
+          bold: "7. Medication Supply Limits (Circular 25/2025/TT-BYT):",
+          text: "Common illnesses are covered up to 30 days of medication. MOH-listed chronic/long-term illnesses are covered up to 90 days.",
+        },
+        {
+          bold: "8. Definition of 'One Visit' & Follow-ups:",
+          text: "Multiple visits to the same specialty on the same day count as 1 visit. Different specialties on the same day count as separate visits. Doctor-scheduled follow-ups count as new visits.",
+        },
+        {
+          bold: "9. Public Hospital Breakdowns & Cancer/Dialysis:",
+          text: "Photocopy/photograph itemized hospital bills before paying at public hospitals (they may retain originals). Cancer/dialysis inpatient claims require discharge papers and itemized room charges.",
+        },
+        {
+          bold: "10. Major Policy Exclusions (Handbook Sec. V & Rule 142):",
+          text: "Excludes: alcohol/drug abuse; law/safety violations; mental/sleep disorders & stress; congenital/hereditary conditions; cosmetic procedures (implants, crowns); weight control; infertility/family planning; experimental treatments.",
+        },
+      ],
+    },
+    contact: {
+      sectionTag: "VI · CONTACT & SUPPORT TEAM",
+      title: "AHF Support Team — Bolttech Vietnam & Insmart",
+      subtitle:
+        "Contact our dedicated account & claims specialists for pre-submission checks (Subject: AHF – Check HSBT – Insured Name), policy inquiries, or direct billing support:",
+      col1Title: "Policy Management & TPA Hotline",
+      col2Title: "Claims Pre-Check & Support (Bolttech)",
+      col3Title: "Hard-Copy Submission Addresses",
+      northRegion: "Hanoi / Northern Region",
+      southRegion: "HCMC / Southern Region",
+      hanoiOffice: "Hanoi (Bolttech & Insmart)",
+      hcmOffice: "Ho Chi Minh City (Bolttech & Insmart)",
+      recipientPrefix: "Dedicated Specialist:",
+      hanoiAddress:
+        "Bolttech: Room 3, 11th Flr, Harec Bldg, 4A Lang Ha, Giang Vo, Hanoi · Insmart: 25th Flr, Ngoc Khanh Plaza, 1 Pham Huy Thong, Giang Vo, Hanoi",
+      hcmAddress:
+        "Bolttech: 3rd Flr, An Khanh Bldg, 63 Pham Ngoc Thach, Xuan Hoa, HCMC · Insmart: 8–9th Flr, 1 Dinh Le, Xom Chieu, HCMC",
+      ctaTitle: "Need a quick lookup? Ask the AI Advisor now",
+      ctaDesc: "",
+      suggestedQuestions: [
+        "How are Inpatient, Outpatient, and Maternity benefits covered for AHF employees?",
+        "What documents are needed to submit a claim under 30M VND via Insmart App or Email?",
+        "What is the same-day VAT invoice rule under Decree 70/2025/NĐ-CP?",
+        "Which clinics are on the Blacklist excluded from insurance payment?",
+        "What are the 30 special policy extensions in the AHF contract?",
+        "Can I get the download links for the Claim Form and Accident Report?",
+      ],
+      openChatBtn: "Open 24/7 AI Advisor Chat",
+      hotlinePrefix: "Insmart TPA Hotline (Direct Billing & Claims):",
+    },
+    chatbot: {
+      headerTitle: "AI Assistant",
+      headerSub: "",
+      welcomeMsg:
+        "Hello! I am **Bolttech Vietnam's AI Assistant** for the **AIDS Healthcare Foundation (AHF)** insurance program (**13/12/2026 – 12/12/2027**, Policy `0000091/HD/CN.4.5/047-KD03/2026`).\n\nI have all **7 official documents** loaded:\n- **AHF Employee Benefits** (Life, Accident, Inpatient, Maternity, Outpatient, Dental, Health Check)\n- **30 Special Extensions** & Waiting Periods\n- **Insmart App / Zalo Mini App** & Claims Guide (< 30M VND)\n- **560+ Direct Billing Facilities** & **43 Blacklisted Clinics**\n- Direct download links for Handbook, Claim Form, Accident Report & Rule 142",
+      inputPlaceholder: "Ask about AHF benefits, Insmart billing, VAT rules, forms...",
+      sendBtn: "Send",
+      thinking: "Searching AHF insurance documents...",
+      quickPromptsLabel: "Frequently asked:",
+      clearChat: "Reset chat",
+    },
+    footer: {
+      copyright:
+        "Copyright © 2026 Bolttech Vietnam · AIDS Healthcare Foundation Health & Accident Insurance Portal (2026 – 2027)",
+      backToTop: "Back to top ↑",
+    },
+  },
+};
